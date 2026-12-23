@@ -1,5 +1,5 @@
-# m3dia
+# M3dia is now Wolf Scoop
 
-Published files of https://m3dia.vaibhavsingh.tech
+This repository only forwards https://m3dia.vaibhavsingh.tech to https://wolfscoop.vaibhavsingh.tech
 
 Copyright (c) 2026 Vaibhav Singh. All rights reserved. Third-party licences are in 3rdpartylicenses.txt.
